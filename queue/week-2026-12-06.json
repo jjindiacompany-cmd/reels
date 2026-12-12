@@ -10,22 +10,22 @@
     "title": "Brain Test: How Many F's Can You Count? #Shorts",
     "description": "How many F's are in this sentence? Most people say 3 — the real answer is 6! Your brain skips right past the word \"of\".\nFollow for a new Brain Test every day.\n\n#BrainTest #MindTricks #Puzzle #DidYouKnow #Shorts",
     "categoryId": "24",
-    "status": "pending",
+    "status": "approved",
     "bufferPostId": null
   },
   {
     "n": 2,
     "date": "2026-12-12",
     "slot": "AM",
-    "dueAt": "2026-12-12T07:00:00+03:00",
+    "dueAt": "2026-12-12T19:00:00+03:00",
     "file": "reels/2026-12-12_am_octopus-three-hearts-blue-blood.mp4",
     "url": "https://raw.githubusercontent.com/jjindiacompany-cmd/reels/main/reels/2026-12-12_am_octopus-three-hearts-blue-blood.mp4",
     "topic": "Octopus: three hearts (two branchial/gill hearts + one systemic), blue copper-based blood (hemocyanin); the systemic heart stops while swimming, so they prefer crawling",
     "title": "An Octopus Has THREE Hearts #Shorts",
     "description": "An octopus has three hearts — two pump blood through the gills, one pumps it around the body. Its blood is blue because it uses copper instead of iron!\nFollow for a new fun fact every day.\n\n#Octopus #Animals #OceanLife #DidYouKnow #Shorts",
     "categoryId": "27",
-    "status": "pending",
-    "bufferPostId": null
+    "status": "scheduled",
+    "bufferPostId": "6b1d1e96bc9ba00e325c6f4a"
   },
   {
     "n": 3,
@@ -38,7 +38,7 @@
     "title": "Brain Test: Which End Is Darker? #Shorts",
     "description": "Which end of the grey bar is darker — left or right? Lock in your answer before the reveal! This is simultaneous contrast: your brain judges a colour by what's around it.\nFollow for a new Brain Test every day.\n\n#BrainTest #OpticalIllusion #Illusion #MindTricks #Shorts",
     "categoryId": "24",
-    "status": "pending",
-    "bufferPostId": null
+    "status": "scheduled",
+    "bufferPostId": "6b1d1e936424bceeb20d9dc0"
   }
 ]
