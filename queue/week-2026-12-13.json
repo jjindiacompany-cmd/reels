@@ -194,5 +194,19 @@
     "categoryId": "24",
     "status": "approved",
     "bufferPostId": null
+  },
+  {
+    "n": 15,
+    "date": "2026-12-13",
+    "slot": "NIGHT",
+    "dueAt": "2026-12-13T02:00:00+03:00",
+    "file": "reels/2026-12-13_night_built-from-scratch-01-pencil.mp4",
+    "url": "https://raw.githubusercontent.com/jjindiacompany-cmd/reels/main/reels/2026-12-13_night_built-from-scratch-01-pencil.mp4",
+    "topic": "Built From Scratch #1 — how a pencil is made: graphite + clay mixed, extruded and fired ~1,000°C, grooved cedar slats, leads glued in a cedar sandwich, sliced into ~9 pencils, painted, ferrule + eraser; pencil 'lead' contains no lead",
+    "title": "Pencil “Lead” Has ZERO Lead — Built From Scratch #1 #Shorts",
+    "description": "Pencil “lead” has never had any lead in it — it's graphite and clay! Here's how a pencil is built from scratch in 6 steps.\nWhat should we build next? Tell me in the comments 👇\n\n#BuiltFromScratch #HowItsMade #Pencil #DidYouKnow #Shorts",
+    "categoryId": "27",
+    "status": "approved",
+    "bufferPostId": null
   }
 ]
