@@ -218,14 +218,14 @@
   "n": 16,
   "date": "2026-12-15",
   "slot": "NIGHT",
-  "dueAt": "now",
+  "dueAt": "2026-12-15T06:30:00+03:00",
   "file": "reels/2026-12-15_night_built-from-scratch-02-igloo.mp4",
   "url": "https://raw.githubusercontent.com/jjindiacompany-cmd/reels/main/reels/2026-12-15_night_built-from-scratch-02-igloo.mp4",
   "topic": "Built From Scratch #2 — an Igloo: Pick firm, wind-packed snow and mark a circle; Cut big snow blocks, starting inside the circle; Lay the first ring, then ramp it into a spiral; Each block leans in a little more, into a dome; Drop the last block in the top, like a cork; Dig a low tunnel entrance and poke an air vent. Fact: Snow is mostly trapped air. Outside it can be minus forty-five, but body heat alone can warm the inside up to sixteen degrees.",
   "title": "Building an Igloo from Scratch 🔨 Part 2 #Shorts",
   "description": "An igloo is built from snow, yet body heat alone can warm it to as much as 16°C while it's −45°C outside. Here's how it's built from scratch in 6 steps.\nWhat should I build next? Tell me in the comments 👇\n\n#BuiltFromScratch #Igloo #HowItsMade #DidYouKnow #Shorts",
   "categoryId": "26",
-  "status": "approved",
+  "status": "scheduled",
   "bufferPostId": null,
   "series": "Built From Scratch",
   "part": 2,
@@ -236,7 +236,10 @@
    "arctic",
    "snow house",
    "shorts"
-  ]
+  ],
+  "postedVia": "vidIQ",
+  "vidiqPostId": "618730c1-4d24-45db-af95-b4b223b7c2f3",
+  "youtubeVideoId": "HQlZ14u3MCk"
  },
  {
   "n": 17,
@@ -249,7 +252,7 @@
   "title": "Building a Log Cabin from Scratch 🔨 Part 3 #Shorts",
   "description": "Most log cabins are built with no nails at all — notched corners lock the logs together. Here's how a log cabin is built from scratch in 6 steps.\nWhat should I build next? Tell me in the comments 👇\n\n#BuiltFromScratch #LogCabin #HowItsMade #DidYouKnow #Shorts",
   "categoryId": "26",
-  "status": "approved",
+  "status": "scheduled",
   "bufferPostId": null,
   "series": "Built From Scratch",
   "part": 3,
@@ -260,7 +263,10 @@
    "saddle notch",
    "cabin",
    "shorts"
-  ]
+  ],
+  "postedVia": "vidIQ",
+  "vidiqPostId": "4a85a5b4-85a5-4817-8cac-9722c61994e7",
+  "youtubeVideoId": "BGIrOgyLSIw"
  },
  {
   "n": 18,
@@ -273,7 +279,7 @@
   "title": "Building a Kerala Nalukettu from Scratch 🔨 Part 4 #Shorts",
   "description": "Nalukettu means \"four blocks\" — four halls around an open courtyard called the nadumuttam. Here's how a traditional Kerala nalukettu is built from scratch in 6 steps.\nWhat should I build next? Tell me in the comments 👇\n\n#BuiltFromScratch #Kerala #Nalukettu #HowItsMade #Shorts",
   "categoryId": "26",
-  "status": "approved",
+  "status": "scheduled",
   "bufferPostId": null,
   "series": "Built From Scratch",
   "part": 4,
@@ -284,7 +290,9 @@
    "nadumuttam",
    "built from scratch",
    "shorts"
-  ]
+  ],
+  "postedVia": "vidIQ",
+  "vidiqPostId": "fdf53bca-e667-404c-a8e2-929dfaeee687"
  },
  {
   "n": 19,
