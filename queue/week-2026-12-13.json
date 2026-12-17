@@ -80,8 +80,8 @@
   "title": "The Tiny Hole in Plane Windows, Explained #Shorts",
   "description": "That tiny hole in your airplane window is called a breather hole. It balances air pressure so the strong outer pane does the work — and helps stop fogging.\nFollow for a new fun fact every day.\n\n#Aviation #HowItWorks #Travel #DidYouKnow #Shorts",
   "categoryId": "27",
-  "status": "approved",
-  "bufferPostId": null
+  "status": "scheduled",
+  "bufferPostId": "6b2428d46490df8af31c1399"
  },
  {
   "n": 7,
@@ -309,7 +309,7 @@
   "title": "Building a Wind-Tower House 🔨 Part 5 #Shorts",
   "description": "Before air conditioning, Gulf homes were cooled by the barjeel — a wind tower that pushes breeze down into the rooms. Here's how a wind-tower house is built from scratch in 6 steps.\nWhat should I build next? Tell me in the comments 👇\n\n#BuiltFromScratch #Barjeel #WindTower #HowItsMade #Shorts",
   "categoryId": "26",
-  "status": "approved",
+  "status": "scheduled",
   "bufferPostId": null,
   "series": "Built From Scratch",
   "part": 5,
@@ -320,7 +320,9 @@
    "gulf architecture",
    "built from scratch",
    "shorts"
-  ]
+  ],
+  "postedVia": "vidIQ",
+  "vidiqPostId": "cd2feab1-9344-4fdb-a6ae-8e72ecfe5620"
  },
  {
   "n": 20,
