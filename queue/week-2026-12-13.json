@@ -181,8 +181,10 @@
   "title": "Brain Test: Count the Grey Dots #Shorts",
   "description": "How many grey dots can you count? The answer will surprise you! This is the Hermann grid, first described in 1870.\nFollow for a new Brain Test every day.\n\n#BrainTest #OpticalIllusion #Illusion #MindTricks #Shorts",
   "categoryId": "24",
-  "status": "approved",
-  "bufferPostId": null
+  "status": "scheduled",
+  "bufferPostId": null,
+  "postedVia": "vidIQ",
+  "vidiqPostId": "3ac65074-31d9-4f1c-a1a6-25cd669e94fe"
  },
  {
   "n": 14,
