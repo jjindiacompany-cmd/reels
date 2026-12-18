@@ -11,5 +11,6 @@ for p in progs:
     mod.prog = p; mod.si = 3
     c.save(); mod.background(c, 0.5); c.restore()
     c.save(); ep.structure(c, p, 0.5); c.restore()
+    if hasattr(mod,'after'): mod.after(c,p,0.5,3)
     badge(c, 9, mod.accent); step_caption(c, 3, "Lay the first ring, then ramp it into a spiral", mod.accent, 1)
     surf.write_to_png(f'/home/claude/bfs/prev_{key}_{p}.png')

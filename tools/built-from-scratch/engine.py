@@ -171,9 +171,9 @@ class Episode:
 
 def render_episode(ep, durs, outdir):
     P = ep.P; m = ep.m; acc = P.accent
-    GAP = 0.65
+    GAP = 0.6
     scene_lens = [d + GAP for d in durs]
-    scene_lens[0] += 0.4; scene_lens[-1] += 1.2
+    scene_lens[0] += 0.4; scene_lens[-1] += 0.9
     total = sum(scene_lens)
     starts = [sum(scene_lens[:i]) for i in range(len(scene_lens))]
     bg = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
@@ -204,18 +204,18 @@ def render_episode(ep, durs, outdir):
             text_c(c, "⟲ REWIND", W / 2, 1000, 80, a=1 - lt / 0.5)
         badge(c, m['part'], acc)
         if si == 0:
-            a = ease(lt / 0.35)
+            a = 1.0   # full hook readable on the very first frame
             # dark band for legibility
-            g = cairo.LinearGradient(0, 180, 0, 640); g.add_color_stop_rgba(0, 0, 0, 0, 0.45 * a); g.add_color_stop_rgba(1, 0, 0, 0, 0)
-            c.set_source(g); c.rectangle(0, 170, W, 470); c.fill()
+            g = cairo.LinearGradient(0, 60, 0, 640); g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(0.35, 0, 0, 0, 0.45 * a); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+            c.set_source(g); c.rectangle(0, 60, W, 580); c.fill()
             sz = 96; font(c, sz)
             while c.text_extents(m['hook'][0]).x_advance > 960: sz -= 2; font(c, sz)
             text_c(c, m['hook'][0], W / 2, 330, sz, a=1.0)
             block_text(c, m['hook'][1], W / 2, 380, 58, 900, col='#ffe082', a=a)
         elif 1 <= si <= 6:
             k = si - 1; a = ease(lt / 0.3)
-            g = cairo.LinearGradient(0, 220, 0, 720); g.add_color_stop_rgba(0, 0, 0, 0, 0.5 * a); g.add_color_stop_rgba(1, 0, 0, 0, 0)
-            c.set_source(g); c.rectangle(0, 220, W, 500); c.fill()
+            g = cairo.LinearGradient(0, 40, 0, 720); g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(0.4, 0, 0, 0, 0.5 * a); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+            c.set_source(g); c.rectangle(0, 40, W, 680); c.fill()
             progress(c, k, ease(min(1, lt / (L * 0.8))), acc)
             step_caption(c, si, m['steps'][k][0], acc, a)
         elif si == 7:
@@ -223,7 +223,7 @@ def render_episode(ep, durs, outdir):
             progress(c, 6, 0, acc)
             rrect(c, 90, 250, 900, 560, 40); c.set_source_rgba(0.06, 0.05, 0.05, 0.88 * a); c.fill()
             rrect(c, 90, 250, 900, 560, 40); setc(c, acc, a); c.set_line_width(6); c.stroke()
-            text_c(c, "DID YOU KNOW?", W / 2, 345, 56, col=acc, a=a)
+            text_c(c, "DID YOU KNOW?", W / 2, 345, 56, col=mix(acc, '#ffffff', 0.45), a=a)
             lines = m['fact'][0].split('\n'); y = 450
             for i, ln in enumerate(lines):
                 big = (i == 1); sz = 92 if big else 54
