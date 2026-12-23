@@ -66,8 +66,8 @@
   "title": "Why Moon Footprints Could Last Millions of Years #Shorts",
   "description": "The footprints astronauts left on the Moon over 50 years ago are still there.\nWith no wind or rain to erase them, they could last for millions of years.\n\n#Moon #Space #Apollo #DidYouKnow #Shorts",
   "categoryId": "27",
-  "status": "approved",
-  "bufferPostId": null
+  "status": "scheduled",
+  "bufferPostId": "6b2c10d833bf98afa2f54f6c"
  },
  {
   "n": 6,
@@ -174,8 +174,11 @@
   "title": "3 Word Riddles That Trick Your Brain #Shorts",
   "description": "3 word riddles where the answer is hiding in plain sight.\nHow many did you solve? Comment below!\n\n#Riddles #RiddleTime #BrainTeaser #Quiz #Shorts",
   "categoryId": "24",
-  "status": "approved",
-  "bufferPostId": null
+  "status": "scheduled",
+  "bufferPostId": null,
+  "postedVia": "vidIQ",
+  "vidiqPostId": "de04057d-41d7-4762-a984-e8aa5b10b0cb",
+  "youtubeVideoId": "S0uqW_EIDNA"
  },
  {
   "n": 13,
@@ -324,7 +327,7 @@
   "title": "Building a Japanese Minka from Scratch 🔨 Part 11 #Shorts",
   "description": "Gassho-style farmhouses in Shirakawa-go, Japan have roofs almost 60° steep, tied with rope and saplings instead of nails and thatched with Miscanthus grass — the shape is named after hands pressed together in prayer. Here's how one is built from scratch in 6 steps.\nWhat should I build next? Tell me in the comments 👇\n\n#BuiltFromScratch #Japan #ShirakawaGo #HowItsMade #Shorts",
   "categoryId": "26",
-  "status": "approved",
+  "status": "scheduled",
   "bufferPostId": null,
   "series": "Built From Scratch",
   "part": 11,
@@ -335,7 +338,10 @@
    "thatched roof",
    "built from scratch",
    "shorts"
-  ]
+  ],
+  "postedVia": "vidIQ",
+  "vidiqPostId": "486cc81c-276a-4ecb-a014-c2b92337a35e",
+  "youtubeVideoId": "RlYRHmFd2vE"
  },
  {
   "n": 20,
