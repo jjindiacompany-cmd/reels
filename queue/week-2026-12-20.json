@@ -80,8 +80,8 @@
   "title": "You're Taller in the Morning — Here's Why #Shorts",
   "description": "You can be up to about 1.5 cm shorter at bedtime than when you wake up.\nGravity squeezes the soft discs in your spine all day, and they recover while you sleep.\n\n#HumanBody #Science #DidYouKnow #FunFacts #Shorts",
   "categoryId": "27",
-  "status": "approved",
-  "bufferPostId": null
+  "status": "scheduled",
+  "bufferPostId": "6b2d626261e424a9f8ad8923"
  },
  {
   "n": 7,
@@ -191,8 +191,11 @@
   "title": "3 Nature Riddles — Beat the Timer! #Shorts",
   "description": "3 riddles about the world around us.\nBeat the 3-second timer and comment your score!\n\n#Riddles #RiddleTime #BrainTeaser #Quiz #Shorts",
   "categoryId": "24",
-  "status": "approved",
-  "bufferPostId": null
+  "status": "scheduled",
+  "bufferPostId": null,
+  "postedVia": "vidIQ",
+  "vidiqPostId": "2f72e1e2-82f1-4533-b348-f209c22e6bb2",
+  "youtubeVideoId": "JWR-swL5MZk"
  },
  {
   "n": 14,
@@ -354,7 +357,7 @@
   "title": "Building a Stepwell from Scratch 🔨 Part 12 #Shorts",
   "description": "Chand Baori in Abhaneri, Rajasthan has 3,500 steps on 13 storeys, about 30 m deep, built in the 9th century. Here's how a stepwell is built from scratch in 6 steps.\nWhat should I build next? Tell me in the comments 👇\n\n#BuiltFromScratch #Stepwell #ChandBaori #India #Shorts",
   "categoryId": "26",
-  "status": "approved",
+  "status": "scheduled",
   "bufferPostId": null,
   "series": "Built From Scratch",
   "part": 12,
@@ -365,7 +368,10 @@
    "ancient india",
    "built from scratch",
    "shorts"
-  ]
+  ],
+  "postedVia": "vidIQ",
+  "vidiqPostId": "b31e6cc9-07cf-4931-be6c-b122f7202b2f",
+  "youtubeVideoId": "_dPlB43_XvY"
  },
  {
   "n": 21,
