@@ -94,8 +94,9 @@
   "title": "Indian Food Had No Chillies?! #Shorts",
   "description": "Chillies are not native to India. They came from the Americas, brought by Portuguese traders about 500 years ago.\nBefore that, the heat in Indian cooking came from black pepper and long pepper.\n\n#Chilli #FoodHistory #IndianFood #DidYouKnow #Shorts",
   "categoryId": "27",
-  "status": "approved",
-  "bufferPostId": null
+  "status": "scheduled",
+  "bufferPostId": "6b2eb3e09150bd720a591615",
+  "postedVia": "Buffer"
  },
  {
   "n": 8,
@@ -208,8 +209,11 @@
   "title": "Most People Miss the Last Riddle #Shorts",
   "description": "3 riddles that get harder each time. Most people miss the last one!\nDid you get it? Comment your score.\n\n#Riddles #RiddleTime #BrainTeaser #Quiz #Shorts",
   "categoryId": "24",
-  "status": "approved",
-  "bufferPostId": null
+  "status": "scheduled",
+  "bufferPostId": null,
+  "postedVia": "vidIQ",
+  "vidiqPostId": "71081053-73e2-4b98-8fea-4c1e48daa666",
+  "youtubeVideoId": "KCMtX9ky7u0"
  },
  {
   "n": 15,
@@ -384,7 +388,7 @@
   "title": "Building an Adobe House from Scratch 🔨 Part 13 #Shorts",
   "description": "Adobe is just clay, sand, water and straw, packed into wooden moulds and dried in the sun — and its thick walls help keep a house cool in summer and warm in winter. Taos Pueblo has been home to its people for about 1,000 years. Here's how an adobe house is built from scratch in 6 steps.\nWhat should I build next? Tell me in the comments 👇\n\n#BuiltFromScratch #Adobe #MudHouse #HowItsMade #Shorts",
   "categoryId": "26",
-  "status": "approved",
+  "status": "scheduled",
   "bufferPostId": null,
   "series": "Built From Scratch",
   "part": 13,
@@ -396,6 +400,9 @@
    "built from scratch",
    "shorts"
   ],
-  "nextTease": "a Treehouse"
+  "nextTease": "a Treehouse",
+  "postedVia": "vidIQ",
+  "vidiqPostId": "d6052a2b-ead9-4c64-a7bb-5a5a0a3ed6cd",
+  "youtubeVideoId": "PPpeTCZ84jE"
  }
 ]
