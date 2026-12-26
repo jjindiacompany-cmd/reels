@@ -10,8 +10,9 @@
     "title": "Reindeer Eyes Change Color Every Winter 🦌 #Shorts",
     "description": "The mirror-like layer inside a reindeer's eye reflects gold in summer and deep blue in the dark Arctic winter. One 2013 study found winter eyes were at least 1,000 times more sensitive to light.\nFollow for a new fun fact every day.\n\n#Reindeer #Animals #Nature #DidYouKnow #Shorts",
     "categoryId": "27",
-    "status": "approved",
-    "bufferPostId": null
+    "status": "scheduled",
+    "bufferPostId": "6b30055c9150bd720acd10de",
+    "postedVia": "Buffer"
   },
   {
     "n": 2,
@@ -108,8 +109,11 @@
     "title": "Fly or Be Invisible? The Twist Changes It 🤯 #Shorts",
     "description": "Would you rather fly or be invisible? Pick A or B before the timer runs out, then see the twist!\nComment your three letters 👇\n\n#WouldYouRather #Superpowers #Quiz #ThisOrThat #Shorts",
     "categoryId": "24",
-    "status": "approved",
-    "bufferPostId": null
+    "status": "scheduled",
+    "bufferPostId": null,
+    "postedVia": "vidIQ",
+    "vidiqPostId": "a81d1ead-decc-4085-8506-f076c627ad63",
+    "youtubeVideoId": "FtYmlNZQdl0"
   },
   {
     "n": 9,
@@ -206,7 +210,7 @@
     "title": "Building a Treehouse from Scratch 🔨 Part 14 #Shorts",
     "description": "Treehouse builders use one big bolt instead of lots of nails, and floating brackets that let the living tree move in the wind. Here's how a treehouse is built from scratch in 6 steps.\nWhat should I build next? Tell me in the comments 👇\n\n#BuiltFromScratch #Treehouse #Woodworking #HowItsMade #Shorts",
     "categoryId": "26",
-    "status": "approved",
+    "status": "scheduled",
     "bufferPostId": null,
     "series": "Built From Scratch",
     "part": 14,
@@ -218,7 +222,10 @@
       "built from scratch",
       "shorts"
     ],
-    "nextTease": "an Inca Rope Bridge"
+    "nextTease": "an Inca Rope Bridge",
+    "postedVia": "vidIQ",
+    "vidiqPostId": "89567900-e48b-4dac-86af-871a7fc97ce2",
+    "youtubeVideoId": "TqzQrrXOIBk"
   },
   {
     "n": 16,
