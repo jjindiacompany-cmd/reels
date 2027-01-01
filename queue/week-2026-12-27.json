@@ -95,8 +95,11 @@
     "title": "A New Habit Doesn't Take 21 Days. It Takes… #Shorts",
     "description": "The 21-day rule came from a 1960 self-help book. A University College London study found an average of 66 days, with a range of 18 to 254. Missing one day didn't matter much.\nWhat habit are you starting? Tell me below 👇\n\n#Habits #NewYear #Productivity #DidYouKnow #Shorts",
     "categoryId": "27",
-    "status": "approved",
-    "bufferPostId": null
+    "status": "scheduled",
+    "bufferPostId": null,
+    "postedVia": "vidIQ",
+    "vidiqPostId": "e73b403e-53c9-4ca2-ab1d-fdc0cadd0416",
+    "youtubeVideoId": "1Y_97Tr4ig4"
   },
   {
     "n": 8,
@@ -182,7 +185,9 @@
     "title": "Would You Rather Get Paid in Chocolate? 🍫 #Shorts",
     "description": "Chocolate or cash? Pick A or B before the timer runs out, then see the twist!\nComment your three letters 👇\n\n#WouldYouRather #Food #Quiz #Chocolate #Shorts",
     "categoryId": "24",
-    "status": "scheduled", "postedVia": "vidIQ", "vidiqPostId": "25cac96f-0db5-4e76-8ccd-e67489412a77",
+    "status": "scheduled",
+    "postedVia": "vidIQ",
+    "vidiqPostId": "25cac96f-0db5-4e76-8ccd-e67489412a77",
     "bufferPostId": null
   },
   {
@@ -197,7 +202,8 @@
     "description": "3 days to the Moon or 7 to 10 months to Mars? Pick A or B before the timer runs out!\nComment your three letters 👇\n\n#WouldYouRather #Space #Quiz #Mars #Shorts",
     "categoryId": "24",
     "status": "approved",
-    "bufferPostId": null
+    "bufferPostId": null,
+    "vidiqPostId": "3a47e659-6fa3-497f-b9b6-c9831fdd9894"
   },
   {
     "n": 15,
@@ -363,7 +369,7 @@
     "title": "Building an Italian Trullo 🔨 Part 20 #Shorts",
     "description": "The trulli of Alberobello in southern Italy are dry-stone houses: double walls filled with rubble and a cone roof of limestone slabs, all without mortar. The tax story is a popular legend. Here's how one is built from scratch in 6 steps.\nWhat should I build next? Tell me in the comments 👇\n\n#BuiltFromScratch #Trulli #Italy #HowItsMade #Shorts",
     "categoryId": "26",
-    "status": "approved",
+    "status": "scheduled",
     "bufferPostId": null,
     "series": "Built From Scratch",
     "part": 20,
@@ -375,6 +381,9 @@
       "built from scratch",
       "shorts"
     ],
-    "nextTease": "a Roman Aqueduct"
+    "nextTease": "a Roman Aqueduct",
+    "postedVia": "vidIQ",
+    "vidiqPostId": "6f154855-08da-4b05-a35c-d41bb46d70dc",
+    "youtubeVideoId": "fpbqYOYm69g"
   }
 ]
