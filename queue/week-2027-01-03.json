@@ -10,8 +10,11 @@
     "title": "Astronauts Say Space Smells Like THIS 🚀 #Shorts",
     "description": "After a spacewalk, astronauts notice a strange smell on their suits, helmets and tools — often described as seared steak, hot metal and welding fumes.\nFollow for a new fun fact every day.\n\n#Space #Astronaut #NASA #DidYouKnow #Shorts",
     "categoryId": "27",
-    "status": "approved",
-    "bufferPostId": null
+    "status": "scheduled",
+    "bufferPostId": null,
+    "postedVia": "vidIQ",
+    "vidiqPostId": "9fb83d62-cdb7-4998-9feb-9517fbbb5328",
+    "youtubeVideoId": "XdOvfMaaOyo"
   },
   {
     "n": 2,
@@ -109,7 +112,8 @@
     "description": "3 countries, 3 food clues each. Can you name them all before the timer runs out?\nComment your score 👇\n\n#GuessTheCountry #Quiz #Geography #Food #Shorts",
     "categoryId": "24",
     "status": "approved",
-    "bufferPostId": null
+    "bufferPostId": null,
+    "vidiqPostId": "668858d7-bc4e-4ef1-b5ec-eb8739b3affe"
   },
   {
     "n": 9,
@@ -206,7 +210,7 @@
     "title": "Building a Roman Aqueduct from Scratch 🔨 Part 21 #Shorts",
     "description": "The Pont du Gard in France carried a Roman aqueduct across a valley on three tiers of stone arches, built largely without mortar. The whole route falls only about 17 m over roughly 50 km. Here's how an aqueduct was built from scratch in 6 steps.\nWhat should I build next? Tell me in the comments 👇\n\n#BuiltFromScratch #RomanAqueduct #AncientRome #Engineering #Shorts",
     "categoryId": "26",
-    "status": "approved",
+    "status": "scheduled",
     "bufferPostId": null,
     "series": "Built From Scratch",
     "part": 21,
@@ -218,7 +222,10 @@
       "built from scratch",
       "shorts"
     ],
-    "nextTease": "a Maasai House"
+    "nextTease": "a Maasai House",
+    "postedVia": "vidIQ",
+    "vidiqPostId": "85029fab-fd93-410c-ae96-a16ee0b3dfd5",
+    "youtubeVideoId": "uiXZNX-oulE"
   },
   {
     "n": 16,
